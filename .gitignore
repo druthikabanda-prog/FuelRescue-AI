@@ -1,0 +1,47 @@
+# Dependencies & Virtual Environments
+node_modules/
+frontend/node_modules/
+.venv/
+backend/.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Production Builds & Local Databases
+dist/
+frontend/dist/
+build/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.tsbuildinfo
+
+# Environment Secrets & Keys (keep *.env.example templates!)
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+*.pem
+*.key
+*.p12
+*.log
+
+# OS / IDE / Temp
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.local
